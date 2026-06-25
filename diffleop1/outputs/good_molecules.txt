@@ -1,0 +1,39 @@
+Good molecules in: /home/msj_team/code/wxys/diffleop1/outputs/
+Criteria: SAScore <= 4.5 AND SCScore <= 4.0
+================================================================================
+SAScore    SCScore    File Path
+--------------------------------------------------------------------------------
+4.1590     3.9654     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_2_012/sdf/0/1.sdf
+4.0357     3.7757     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_2_011/sdf/0/0.sdf
+4.2841     3.9485     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_3_017/sdf/0/1.sdf
+4.2810     3.6534     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_2_026/sdf/0/1.sdf
+4.3262     3.9921     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_2_007/sdf/0/0.sdf
+4.0416     3.8912     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_012/sdf/0/0.sdf
+4.0264     3.8898     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_012/sdf/0/1.sdf
+4.1740     3.9332     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_011/sdf/0/1.sdf
+4.0559     3.9712     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_3_011/sdf/0/0.sdf
+4.0559     3.9712     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_3_011/sdf/0/1.sdf
+4.1076     3.9590     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_015/sdf/0/1.sdf
+4.3432     3.9532     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_011/sdf/0/1.sdf
+4.4415     3.8285     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_3_007/sdf/0/0.sdf
+3.9792     3.8574     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_3_012/sdf/0/0.sdf
+3.9792     3.8574     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_3_012/sdf/0/1.sdf
+4.2905     3.9553     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_005/sdf/0/0.sdf
+4.2905     3.9553     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_005/sdf/0/1.sdf
+4.2784     3.8699     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_3_027/sdf/0/0.sdf
+4.2784     3.8699     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_3_027/sdf/0/1.sdf
+4.0800     3.7748     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_1_013/sdf/0/0.sdf
+3.9396     3.6504     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_1_013/sdf/0/1.sdf
+4.4415     3.8285     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_1_007/sdf/0/1.sdf
+4.3431     3.9412     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_027/sdf/0/0.sdf
+4.2722     3.6694     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_3_026/sdf/0/0.sdf
+4.3541     3.8948     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_2_018/sdf/0/0.sdf
+4.2905     3.9553     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_005/sdf/0/0.sdf
+4.1085     3.9080     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_020/sdf/0/0.sdf
+4.2703     3.9812     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_1_019/sdf/0/0.sdf
+4.2196     3.9307     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_1_019/sdf/0/1.sdf
+4.4523     3.8799     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_1_027/sdf/0/1.sdf
+4.1584     3.9087     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_3_005/sdf/0/1.sdf
+4.0357     3.7757     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case3_1_011/sdf/0/0.sdf
+4.1540     3.7931     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case4_018/sdf/0/0.sdf
+4.4114     3.9611     /home/msj_team/code/wxys/diffleop1/outputs/sampling_dec_for_case5_2_019/sdf/0/1.sdf

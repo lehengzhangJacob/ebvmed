@@ -1,0 +1,33 @@
+name: diffleop
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - numpy=1.24.4
+  - scipy=1.8.0
+  - pandas=1.4.2
+  - matplotlib=3.4.3
+  - scikit-learn=1.1.0
+  - pytorch=1.10.1
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.3
+  - biopython=1.79
+  - cython=3.0.5
+  - pip:
+    - absl-py==0.15.0
+    - aiohttp==3.8.1
+    - biopython==1.79
+    - torch-geometric==2.0.4
+    - torch-scatter==2.0.9
+    - torch-sparse==0.6.13
+    - torch-spline-conv==1.2.1
+    - torchdrug==0.1.2
+    - tqdm==4.64.0
+    - requests==2.27.1
+    - packaging==21.3
+    - typing-extensions==4.1.1

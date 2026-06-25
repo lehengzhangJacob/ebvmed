@@ -1,0 +1,8 @@
+Good molecules in: /home/msj_team/code/wxys/diffleop/data/case
+Criteria: SAScore <= 4.5 AND SCScore <= 4.0
+================================================================================
+SAScore    SCScore    File Path
+--------------------------------------------------------------------------------
+3.1914     3.3392     /home/msj_team/code/wxys/diffleop/data/case/dec1/retain.sdf
+3.1914     3.3392     /home/msj_team/code/wxys/diffleop/data/case/dec/retain.sdf
+3.4511     3.0185     /home/msj_team/code/wxys/diffleop/data/case/linker/retain.sdf

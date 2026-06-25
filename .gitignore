@@ -1,0 +1,43 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Secrets & local tools
+0/
+proxy_tool_v2.tar.gz
+shell-hook.sh
+**/deepseek_API.txt
+**/deepseek.txt
+**/*_API.txt
+
+# Large archives & datasets
+*.tar.gz
+*.zip
+crossdocked_pocket10/
+mosei_raw*
+mosi_dataset*
+sims_dataset*
+mustard_raw*
+
+# Training logs & heavy checkpoints
+**/logs/
+**/nohup.out
+Diffleop-main/logs/
+*.pt
+!**/configs/**/*.pt
+
+# Large binaries
+**/core
+**/p2rank_2.3.tar.gz
+**/geoip.metadb
+**/cache.db
+
+# IDE local
+.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
